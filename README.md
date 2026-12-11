@@ -1,7 +1,7 @@
 # CV Youth Coach
 
 A simple static practice builder for Central Valley Youth Soccer coaches in
-Monaca, Pennsylvania (U8 and U10).
+Monaca, Pennsylvania (U6 through U12).
 Build a 60–90 minute session focused on **fundamentals and lots of touches**
 from a visual activity library, with a live timeline and skill-focus summary.
 
@@ -17,7 +17,7 @@ Open `index.html` in a browser. No build step and no dependencies.
    - **Core focus** tags for the top skills; expand **Skill breakdown** for all coverage bars (primary skill counts full time, secondary skills count half)
 4. **Copy link** to share the exact plan (stored in the URL), or **Print** a field-ready plan with diagrams and coaching points. The plan is also saved in your browser.
 
-Trainings work for both U8 and U10; use the suggested progressions to make them harder.
+Trainings work for U6 through U12; use the suggested progressions to make them harder.
 
 ## Adding trainings
 
