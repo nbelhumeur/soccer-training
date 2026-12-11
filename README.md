@@ -1,6 +1,7 @@
-# Soccer Training – Youth Coach Practice Planner
+# CV Youth Coach
 
-A simple static practice builder for youth soccer coaches (U8 and U10).
+A simple static practice builder for Central Valley Youth Soccer coaches in
+Monaca, Pennsylvania (U8 and U10).
 Build a 60–90 minute session focused on **fundamentals and lots of touches**
 from a visual activity library, with a live timeline and skill-focus summary.
 
@@ -26,7 +27,7 @@ Trainings live in the `LIB` object in `index.html`. Each has a default duration,
 
 This site needs no build step. Publish directly from the repository:
 
-1. Commit and push `index.html`, `styles.css`, `.nojekyll`, and this README to `main`.
+1. Commit and push `index.html`, `styles.css`, `logo.svg`, `cv-mark.png`, `.nojekyll`, and this README to `main`.
 2. Open [Settings → Pages](https://github.com/nbelhumeur/soccer-training/settings/pages).
 3. Set **Source** to **Deploy from a branch**, select **main** and **/ (root)**, then **Save**.
 4. Wait for the **pages build and deployment** run to complete in the Actions tab.

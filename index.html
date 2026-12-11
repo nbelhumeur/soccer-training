@@ -3,25 +3,27 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Touchline — Youth Soccer Practice Planner</title>
+<title>CV Youth Coach — Youth Soccer Practice Planner</title>
+<meta name="description" content="A practice planning resource for Central Valley Youth Soccer coaches in Monaca, Pennsylvania.">
+<link rel="icon" type="image/png" href="cv-mark.png">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 <header>
   <div class="nav-inner">
-    <a class="brand" href="./" aria-label="Touchline home"><span class="brand-mark" aria-hidden="true">t.</span>touchline<span class="brand-dot">/</span></a>
-    <span class="nav-label">The youth coach's playbook</span>
+    <a class="brand" href="./" aria-label="CV Youth Coach home"><span class="brand-mark" aria-hidden="true"><img src="cv-mark.png" alt="" width="38" height="31"></span><span class="brand-name">CV Youth Coach</span></a>
+    <span class="nav-label">Central Valley Youth Soccer<br>Monaca, PA</span>
     <a class="nav-link" href="#plan">Practice builder <span aria-hidden="true">↗</span></a>
   </div>
 </header>
 
 <section class="hero" aria-labelledby="pageTitle">
   <div>
-    <p class="eyebrow"><span class="live-dot"></span> SMALL GAMES. BIG DEVELOPMENT.</p>
+    <p class="eyebrow"><span class="live-dot"></span> CENTRAL VALLEY YOUTH SOCCER · MONACA, PA</p>
     <h1 id="pageTitle">Less standing.<br>More <em>playing.</em></h1>
     <p class="hero-copy">Good practices start with a simple plan. Pick your activities,<br class="desktop-break"> build their skills, and keep the ball moving.</p>
   </div>
-  <div class="hero-note"><span class="note-symbol" aria-hidden="true">↗</span><strong>Built for the grassroots.</strong><p>U8 &amp; U10 · 60–90 minutes<br>Fundamentals first. A ball at their feet.</p></div>
+  <div class="hero-note"><span class="note-symbol" aria-hidden="true">↗</span><strong>Made for CV coaches.</strong><p>U8 &amp; U10 · 60–90 minutes<br>Fundamentals first. A ball at their feet.</p></div>
 </section>
 
 <div class="layout">
@@ -39,6 +41,7 @@
   </main>
 
   <aside id="plan" aria-label="Your practice plan">
+    <p class="print-brand">CV Youth Coach · Central Valley Youth Soccer</p>
     <div class="plan-heading"><div><p class="eyebrow">THE SESSION</p><h2>Your practice</h2></div><span class="plan-count" id="planCount">0 activities</span></div>
     <div class="time-summary">
     <div class="total" aria-live="polite" aria-atomic="true"><b id="totalMin">0</b><span>min</span></div>
@@ -211,23 +214,23 @@ function diagram(a) {
   const d = a.d, mid = "ah" + svgCount++;
   const svg = se("svg", { viewBox: "0 0 200 130", class: "diagram", role: "img", "aria-label": `Diagram: ${a.title}, ${d.label}` });
   const m = se("marker", { id: mid, viewBox: "0 0 10 10", refX: 8, refY: 5, markerWidth: 5, markerHeight: 5, orient: "auto-start-reverse" }, se("defs", {}, svg));
-  se("path", { d: "M0,0 L10,5 L0,10 z", fill: "#347d67" }, m);
-  if (d.label === "Circle") se("circle", { cx: 100, cy: 70, r: 50, fill: "none", stroke: "#8bb5a2", "stroke-width": 1, "stroke-dasharray": "4 3" }, svg);
+  se("path", { d: "M0,0 L10,5 L0,10 z", fill: "#365d99" }, m);
+  if (d.label === "Circle") se("circle", { cx: 100, cy: 70, r: 50, fill: "none", stroke: "#8faad0", "stroke-width": 1, "stroke-dasharray": "4 3" }, svg);
   else {
-    se("rect", { x: 10, y: 10, width: 180, height: 110, rx: 2, fill: "none", stroke: "#8bb5a2", "stroke-width": 1 }, svg);
-    se("line", { x1: 100, y1: 10, x2: 100, y2: 120, stroke: "#c8dcd0", "stroke-width": 0.7 }, svg);
-    se("circle", { cx: 100, cy: 65, r: 17, fill: "none", stroke: "#c8dcd0", "stroke-width": 0.7 }, svg);
+    se("rect", { x: 10, y: 10, width: 180, height: 110, rx: 2, fill: "none", stroke: "#8faad0", "stroke-width": 1 }, svg);
+    se("line", { x1: 100, y1: 10, x2: 100, y2: 120, stroke: "#c6d5e9", "stroke-width": 0.7 }, svg);
+    se("circle", { cx: 100, cy: 65, r: 17, fill: "none", stroke: "#c6d5e9", "stroke-width": 0.7 }, svg);
   }
   (d.gates || []).forEach(([x, y]) => [-6, 6].forEach(o => se("circle", { cx: x + o, cy: y, r: 2.5, fill: "#ff9800" }, svg)));
   (d.cones || []).forEach(([x, y]) => se("circle", { cx: x, cy: y, r: 2.8, fill: "#ff9800" }, svg));
   (d.goals || []).forEach(g => d.goalsV
-    ? se("rect", { x: g[0] - 3, y: 65 - g[2] / 2, width: 6, height: g[2], fill: "#347d67" }, svg)
-    : se("rect", { x: g[0], y: g[1] - 3, width: g[2], height: 6, fill: "#347d67" }, svg));
+    ? se("rect", { x: g[0] - 3, y: 65 - g[2] / 2, width: 6, height: g[2], fill: "#365d99" }, svg)
+    : se("rect", { x: g[0], y: g[1] - 3, width: g[2], height: 6, fill: "#365d99" }, svg));
   (d.arrows || []).forEach(([x1, y1, x2, y2, dashed]) =>
-    se("line", { x1, y1, x2, y2, stroke: "#347d67", "stroke-width": 1.5, "marker-end": `url(#${mid})`, ...(dashed ? { "stroke-dasharray": "4 3" } : {}) }, svg));
-  const colors = { 1: "#276b56", 2: "#cc754d", 3: "#263d34" };
+    se("line", { x1, y1, x2, y2, stroke: "#365d99", "stroke-width": 1.5, "marker-end": `url(#${mid})`, ...(dashed ? { "stroke-dasharray": "4 3" } : {}) }, svg));
+  const colors = { 1: "#294d91", 2: "#c36a42", 3: "#1d2b45" };
   (d.players || []).forEach(([x, y, t]) => se("circle", { cx: x, cy: y, r: 5, fill: colors[t] || colors[1], stroke: "#fff", "stroke-width": 1.5 }, svg));
-  se("text", { x: 100, y: 128, "text-anchor": "middle", fill: "#416956", "font-size": 7, "font-family": "system-ui" }, svg).textContent = d.label;
+  se("text", { x: 100, y: 128, "text-anchor": "middle", fill: "#405d85", "font-size": 7, "font-family": "system-ui" }, svg).textContent = d.label;
   return svg;
 }
 
@@ -319,7 +322,7 @@ function renderLibrary() {
         h("div", { className: "meta" }, h("span", { textContent: a.players }), h("span", { textContent: a.space })),
         h("details", {}, h("summary", { textContent: "How to run it" }),
           h("p", { className: "activity-setup", textContent: a.setup }),
-          h("p", { className: "help-text", textContent: "Green / terracotta: players · Dark: coach · Orange: cones · Dashed arrow: pass" }),
+          h("p", { className: "help-text", textContent: "Blue / terracotta: players · Dark: coach · Orange: cones · Dashed arrow: pass" }),
           h("h4", { textContent: "Steps" }), h("ul", {}, a.steps.map(s => h("li", { textContent: s }))),
           h("h4", { textContent: "Coaching points" }), h("ul", {}, a.points.map(s => h("li", { textContent: s })))),
         add));
